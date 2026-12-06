@@ -1,0 +1,17 @@
+{
+  "preset": "laravel",
+  "rules": {
+    "statement_indentation": true,
+    "method_chaining_indentation": true,
+    "array_indentation": true,
+    "indentation_type": true,
+    "no_extra_blank_lines": {
+      "tokens": [
+        "extra",
+        "parenthesis_brace_block",
+        "square_brace_block",
+        "curly_brace_block"
+      ]
+    }
+  }
+}
